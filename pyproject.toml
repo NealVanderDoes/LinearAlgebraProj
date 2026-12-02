@@ -3,6 +3,6 @@ name = "linearalgebraproj"
 version = "0.1.0"
 requires-python = ">=3.14"
 dependencies = [
-    "pip>=26.3",
-    "uv>=0.13.9",
+    "pandas>=3.1.2",
+    "pyside6>=6.12.1",
 ]
